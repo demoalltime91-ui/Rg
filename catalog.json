@@ -1,1 +1,9 @@
-
+{
+  "name": "RG",
+  "catalogs": [
+    "Movies",
+    "Series",
+    "Anime",
+    "Anime Movies"
+  ]
+}
